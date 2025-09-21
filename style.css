@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: Roboto, Helvetica, sans-serif
+}
+
+.header {
+    display: flex;
+    background-color: #1f2937;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 48px;
+}
+
+.logo {
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+.header-links > ul {
+    list-style: none;
+    display: flex;
+    column-gap: 16px;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.welcome-section {
+    display: flex;
+}
+
+.content-left {
+    display: flex;
+    flex-direction: column;
+}
